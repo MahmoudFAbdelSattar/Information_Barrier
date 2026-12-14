@@ -4,7 +4,7 @@ Computational Supplementary Material
 
 This repository contains the computational framework accompanying the research manuscript:
 
-«The Information Barrier of Algebraic Wall Functions: Why U and k Cannot Determine the Arcsinh-Transformed Velocity Variance»
+«The Information Barrier of Algebraic Wall Functions: Why U and k Cannot Determine the Arcsinh-Transformed Velocity Variance» 
 
 The project investigates a fundamental information limitation of algebraic turbulence closures that attempt to determine the variance of an arcsinh-transformed velocity magnitude using only the mean streamwise velocity (U) and turbulent kinetic energy (k).
 
